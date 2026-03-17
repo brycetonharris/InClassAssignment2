@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Reveal Zoo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="main">
+      <p class="eyebrow">Web Design: Image Reveal/Hide</p>
+      <h1>Click on the buttons below to reveal or hide the animal images</h1>
+    </section>
+
+    <section class="zoo-grid" aria-label="Animal reveal controls">
+      <article class="animal-card" data-animal-card>
+        <button class="reveal-btn" type="button" data-animal="cat">Reveal a CAT</button>
+        <div class="result-panel" data-panel hidden>
+          <img src="tabby-cat.jpg" alt="A tabby cat" class="animal-image">
+          <button class="hide-btn" type="button" data-hide="cat">Hide Result</button>
+        </div>
+      </article>
+
+      <article class="animal-card" data-animal-card>
+        <button class="reveal-btn" type="button" data-animal="dog">Reveal a DOG</button>
+        <div class="result-panel" data-panel hidden>
+          <img src="dog.jpg" alt="A dog" class="animal-image">
+          <button class="hide-btn" type="button" data-hide="dog">Hide Result</button>
+        </div>
+      </article>
+
+      <article class="animal-card" data-animal-card>
+        <button class="reveal-btn" type="button" data-animal="cow">Reveal a COW</button>
+        <div class="result-panel" data-panel hidden>
+          <img src="cow.jpg" alt="A cow" class="animal-image">
+          <button class="hide-btn" type="button" data-hide="cow">Hide Result</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="footer-bar">
+      <button class="reset-btn" id="reset-zoo" type="button">Reset Zoo</button>
+      <h3 id="counter">Animals on Screen: 0</h3>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
